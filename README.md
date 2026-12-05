@@ -40,17 +40,19 @@ Backend: Python + FastAPI
 
 AI Vision: Moondream (Local Vision-Language Model)
 
-Object Detection: YOLO
+Object Detection: GEMINI VISION , HYDROGEN , NEON , FLASH 3.5
 
-OCR: Tesseract OCR
+offline object detection: COCO-SSD 
 
 Speech Recognition: OpenAI Whisper (Local)
 
-Text-to-Speech: Browser SpeechSynthesis
+Text-to-Speech: Tensorflow.js
 
-Agent Framework: LangGraph
+learn image: Tensorflow.js
 
-Database: SQLite
+Agent Framework:  GEMINI VISION
+
+Database:  GEMINI VISION , COCO-SSD 
 
 Code Hosting: GitHub
 
