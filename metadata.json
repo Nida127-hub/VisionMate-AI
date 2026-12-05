@@ -1,0 +1,6 @@
+{
+  "name": "Drishti — AI Vision Companion",
+  "description": "Real-time AI image recognition and spoken surroundings narrator for blind and low-vision users in English, Hindi, Kannada, and Tamil with offline-first mode.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
